@@ -1,7 +1,7 @@
 {
    project =
    {
-      description="⌨️ mulle-freetype is a mulle-sde dependency convenience";
+      description="Part of [MulleUI](https://github.com/MulleUI) — UIKit-shaped modular GUI libraries for mulle-objc.";
       domain="github";
       language="c";
       dialect="c";
@@ -10,7 +10,6 @@
       repo="mulle-freetype";
       homepage="https://github.com/MulleUI/mulle-freetype";
       license="UNLICENSED";
-      version="0.1.1";
    };
    dependencies =
    (

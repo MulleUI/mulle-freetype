@@ -1,6 +1,8 @@
 # mulle-freetype
 
-#### ⌨️ mulle-freetype is a mulle-sde dependency convenience
+Part of [MulleUI](https://github.com/MulleUI) — UIKit-shaped modular GUI libraries for mulle-objc.
+
+#### Part of [MulleUI](https://github.com/MulleUI) — UIKit-shaped modular GUI libraries for mulle-objc.
 
 
 # mulle-freetype
@@ -86,7 +88,7 @@ mulle-sde install --prefix /usr/local \
    https://github.com/MulleUI/mulle-freetype/archive/latest.tar.gz
 ```
 
-### Legacy Installation
+### Manual Installation
 
 Install the requirements:
 
