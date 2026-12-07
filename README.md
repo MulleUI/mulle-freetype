@@ -1,5 +1,7 @@
 # mulle-freetype
 
+Part of [MulleUI](https://github.com/MulleUI) — UIKit-shaped modular GUI libraries for mulle-objc.
+
 #### Part of [MulleUI](https://github.com/MulleUI) — UIKit-shaped modular GUI libraries for mulle-objc.
 
 
@@ -79,7 +81,7 @@ will typically be found first.
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install mulle-freetype and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install mulle-freetype and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \

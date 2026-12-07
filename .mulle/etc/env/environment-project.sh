@@ -53,3 +53,21 @@ export PROJECT_SOURCE_DIR="src"
 export PROJECT_ASSET_DIR="DEFAULT"
 
 
+#
+#
+#
+export TEST_PROJECT_URL="/home/src/srcO/MulleUI"
+
+
+#
+#
+#
+export TEST_PROJECT_NODETYPE="git"
+
+
+#
+#
+#
+export TEST_PROJECT_TAG=""
+
+
