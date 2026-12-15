@@ -1,3 +1,15 @@
+### 0.1.2
+
+
+
+
+* Drop the repeated MulleUI introduction paragraph
+
+
+
+* Add a MulleUI description line at the top of the README
+* Correct the mulle-sde install link to its documentation site
+
 ### 0.1.1
 
 
