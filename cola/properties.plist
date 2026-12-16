@@ -10,7 +10,6 @@
       repo="mulle-freetype";
       homepage="https://github.com/MulleUI/mulle-freetype";
       license="UNLICENSED";
-      version="0.1.2";
    };
    dependencies =
    (
